@@ -10,7 +10,7 @@
 - sudo pacman -S python3-pip
 - sudo pacman -S git
 ### For all Linux platforms
-- git clone https://github.com/antonstechde/AntonstechBotRemastered/                                                                                        
+- git clone https://github.com/antonstechde/antonstechbotv2/                                                                                        
 - cd AntonstechBotRemastered
 - pip3 install -r requirements.txt
 - python3 main.py
