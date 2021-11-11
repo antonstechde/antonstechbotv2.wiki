@@ -18,8 +18,7 @@
 ## Windows
 So of course you can host the bot on Windows but everyone with more than 15 IQ is going to use Linux so I am not going to documentate it
 
-# API Keys
-## Discord Bot Token
+# Discord Bot Token
 - go to [https://discord.com/developers](https://discord.com/developers)
 - Unless you have an account with the developer portal, register first.
 - Click on the menu icon and go to Applications. Then click on New Application. You will then be asked to enter a name for the app.
@@ -30,4 +29,4 @@ So of course you can host the bot on Windows but everyone with more than 15 IQ i
   Bot to the server. To do this, copy the link into the browser and select the appropriate server.
 - The test server is quickly created. Use either the Discord website or the Discord app and click on the plus icon on the left side of the corresponding application.
 
-The rest is following soon
+# Next you have to set up a PostgreSQL database. Check out the Tutorial [here](https://github.com/antonstechde/antonstechbotv2/wiki/Databases)
